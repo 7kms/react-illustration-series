@@ -3,7 +3,7 @@ title: reconciler 运作流程
 group:
   title: 运行核心
   order: 1
-order: 1
+order: 2
 ---
 
 # reconciler 运作流程
