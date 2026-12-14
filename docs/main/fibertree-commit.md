@@ -1,7 +1,7 @@
 ---
 title: fiber 树渲染
 group: 运行核心
-order: 7
+order: 8
 ---
 
 # fiber 树渲染

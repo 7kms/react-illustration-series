@@ -1,7 +1,7 @@
 ---
 title: fiber 树构造(对比更新)
 group: 运行核心
-order: 6
+order: 7
 ---
 
 # fiber 树构造(对比更新)

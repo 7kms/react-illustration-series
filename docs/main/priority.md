@@ -1,7 +1,7 @@
 ---
 title: 优先级管理
 group: 运行核心
-order: 2
+order: 3
 ---
 
 # React 中的优先级管理

@@ -10,6 +10,8 @@ order: 1
 
 ## 概览
 
+> 本章是“运行核心”的总览地图, 先给出 `reconciler` 的 4 个阶段, 后续章节再逐一展开。需要注意阅读顺序与源码执行顺序不同: 应用实际运行时先执行启动过程(`ReactDOM.render` / `createRoot`), 再经 `updateContainer` 进入本章的“输入”阶段。
+
 通过前文[宏观包结构](./macro-structure.md)和[两大工作循环](./workloop.md)中的介绍, 对`react-reconciler`包有一定了解.
 
 此处先归纳一下`react-reconciler`包的主要作用, 将主要功能分为 4 个方面:

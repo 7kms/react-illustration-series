@@ -1,7 +1,7 @@
 ---
 title: 启动过程
 group: 运行核心
-order: 1
+order: 2
 ---
 
 # React 应用的启动过程
