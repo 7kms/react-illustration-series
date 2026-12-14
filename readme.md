@@ -44,8 +44,8 @@
 
 ### 运行核心
 
-- [启动过程](./docs/main/bootstrap.md)
 - [reconciler 运作流程](./docs/main/reconciler-workflow.md)
+- [启动过程](./docs/main/bootstrap.md)
 - [优先级管理](./docs/main/priority.md)
 - [scheduler 调度原理](./docs/main/scheduler.md)
 - [fiber 树构造(基础准备)](./docs/main/fibertree-prepare.md)

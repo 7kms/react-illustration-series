@@ -1,12 +1,12 @@
 ---
 title: 启动过程
 group: 运行核心
-order: 1
+order: 2
 ---
 
 # React 应用的启动过程
 
-在后文[`reconciler 运作流程`](./reconciler-workflow.md)会把`reconciler`的流程归结成 4 个步骤.
+在前文[`reconciler 运作流程`](./reconciler-workflow.md)把`reconciler`的流程归结成 4 个步骤.
 
 本章节主要讲解`react`应用程序的启动过程, 位于`react-dom`包, 衔接`reconciler 运作流程`中的[`输入`](./reconciler-workflow.md#输入)步骤.
 
@@ -394,7 +394,7 @@ export function updateContainer(
 
 `updateContainer`函数位于`react-reconciler`包中, 它串联了`react-dom`与`react-reconciler`. 此处暂时不深入分析`updateContainer`函数的具体功能, 需要关注其最后调用了`scheduleUpdateOnFiber`.
 
-在后文[`reconciler 运作流程`](./reconciler-workflow.md)中, 会重点分析`scheduleUpdateOnFiber`是`输入`阶段的入口函数.
+在前文[`reconciler 运作流程`](./reconciler-workflow.md)中, 重点分析过`scheduleUpdateOnFiber`是`输入`阶段的入口函数.
 
 所以到此为止, 通过调用`react-dom`包的`api`(如: `ReactDOM.render`), `react`内部经过一系列运转, 完成了初始化, 并且进入了`reconciler 运作流程`的第一个阶段.
 
