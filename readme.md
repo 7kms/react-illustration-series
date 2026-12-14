@@ -34,20 +34,6 @@
 
 * [`react@17.0.2`](https://github.com/facebook/react/releases/tag/v17.0.2)相较于`v17.0.1`, 改动集中于`Scheduler`包, 主干逻辑没有变动, 只与调度[性能统计相关](https://github.com/facebook/react/compare/v17.0.1...v17.0.2).
 
-## React 19 更新计划
-
-本系列现有内容以 `react@17.0.2` 为基线。下一阶段不再单独维护一套 React 18 版本，而是直接以 React 19 为目标版本更新；React 18 引入的 `createRoot`、并发渲染、自动批处理、Transitions 与 Suspense 等变化，会作为 17 → 19 的前置差异一并说明。
-
-计划顺序如下：
-
-1. 保留现有 React 17 内容作为历史基线，修正章节顺序、失效链接与已知勘误。
-2. 新增 17 → 18 → 19 差异总览，说明入口 API、渲染模式、调度与优先级等关键变化。
-3. 按“基本概念 → 运行核心 → 状态管理 → 交互”的现有结构，逐章以 React 19 源码重新核对结论、源码链接与配图。
-4. 补充 React 19 新增或强化的主题，包括 Actions、`use`、ref 作为 prop、Context 作为 provider，以及 Server Components / Server Actions 的边界。
-5. 每章更新时保留版本标注，避免把 React 17 的结论直接套用到 React 19。
-
-在 React 19 章节完成前，阅读现有文章时请注意：文中源码结论默认对应 React 17.0.2。
-
 ## 主要内容
 
 ### 基本概念
