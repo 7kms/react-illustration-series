@@ -1,7 +1,7 @@
 ---
 title: 调度原理
 group: 运行核心
-order: 3
+order: 4
 ---
 
 # React 调度原理(scheduler)
